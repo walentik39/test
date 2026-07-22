@@ -12,7 +12,6 @@ class A:
             with open('test.odt','r') as myfile:
                 s = myfile.read()
                 print(s)
-            os.system('> test.odt')    
         return two_main(self)
 class B:
     def func(self):
